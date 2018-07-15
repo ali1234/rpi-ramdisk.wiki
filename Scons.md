@@ -18,6 +18,7 @@ Status:
 * Packages can depend on debs for building.
 * Packages can depend on other packages.
 * Root built but not configured and packages not installed.
+* Root filesystem packed into initrd.
 
 TODO:
 
