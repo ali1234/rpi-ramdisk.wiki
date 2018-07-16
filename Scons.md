@@ -10,15 +10,12 @@ Sources:
 * [packages/qt/SConscript](https://github.com/ali1234/rpi-ramdisk/blob/scons/packages/qt/SConscript)
 * [packages/qmldemo/SConscript](https://github.com/ali1234/rpi-ramdisk/blob/scons/packages/qmldemo/SConscript)
 * [packages/qmlrss/SConscript](https://github.com/ali1234/rpi-ramdisk/blob/scons/packages/qmlrss/SConscript)
+* [raspbian/SConscript](https://github.com/ali1234/rpi-ramdisk/blob/scons/raspbian/SConscript) (This is the big one)
 
 Status:
 
-* Kernel built.
-* Sysroot built.
-* Packages can depend on debs for building.
-* Packages can depend on other packages.
-* Root built but not configured and packages not installed.
-* Root filesystem packed into initrd.
+* Everything is built
+* Some dependencies aren't working right but the first build should work
 
 TODO:
 
